@@ -16,7 +16,7 @@ Watch the full **60-second stick-figure thriller** (`assets/examples/lost-phone-
 
 ## Install
 ```bash
-git clone https://github.com/deenukhan/stick-figure-shorts.git ~/.gemini/config/skills/stick-figure-shorts
+git clone https://github.com/SandeshYaar/stick-figure-shorts.git ~/.gemini/config/skills/stick-figure-shorts
 ```
 Then follow [SETUP.md](SETUP.md): Node 18+, ffmpeg, Python 3, an ElevenLabs connection, and a restart of Google Antigravity.
 
